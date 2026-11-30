@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F8F7">
+
+    <!-- Scrollable About Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- App Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VoltBill"
+                android:textColor="#173D52"
+                android:textSize="26sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Electricity Bill Estimator"
+                android:textColor="#71858A"
+                android:textSize="13sp"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Page Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About VoltBill"
+                android:textColor="#173D52"
+                android:textSize="24sp"
+                android:textStyle="bold"/>
+
+            <!-- App Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="VoltBill is an electricity bill estimation application that helps users calculate their estimated electricity charges, view automatic rebates and manage their saved bill records."
+                android:textColor="#52666D"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Developer Information Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:background="#FFFFFF"
+                android:padding="18dp">
+
+                <ImageView
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:src="@drawable/profile_photo"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Developer profile photo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Developer Information"
+                    android:textColor="#173D52"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Name: Norkhairun Humaira Binti Abdul Rahman"
+                    android:textColor="#52666D"
+                    android:textSize="14sp"
+                    android:padding="5dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Student ID: 2024429012"
+                    android:textColor="#52666D"
+                    android:textSize="14sp"
+                    android:padding="5dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Programme/Class: CDCS2405A"
+                    android:textColor="#52666D"
+                    android:textSize="14sp"
+                    android:padding="5dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Course Code: ICT602"
+                    android:textColor="#52666D"
+                    android:textSize="14sp"
+                    android:padding="5dp"/>
+
+            </LinearLayout>
+
+            <!-- Main Features -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Main Features"
+                android:textColor="#173D52"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Feature 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="10dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_calculator"
+                    android:tint="#173D52"
+                    android:contentDescription="Calculator icon"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Electricity Bill Calculation"
+                    android:textColor="#173D52"
+                    android:textSize="14sp"
+                    android:paddingStart="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Feature 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginTop="4dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_percent"
+                    android:tint="#173D52"
+                    android:contentDescription="Percentage icon"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Automatic Rebate Calculation"
+                    android:textColor="#173D52"
+                    android:textSize="14sp"
+                    android:paddingStart="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Feature 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginTop="4dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_save"
+                    android:tint="#173D52"
+                    android:contentDescription="Save icon"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Save Bill Records"
+                    android:textColor="#173D52"
+                    android:textSize="14sp"
+                    android:paddingStart="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Feature 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginTop="4dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_history"
+                    android:tint="#173D52"
+                    android:contentDescription="History icon"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="View Bill History"
+                    android:textColor="#173D52"
+                    android:textSize="14sp"
+                    android:paddingStart="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Feature 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginTop="4dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_edit"
+                    android:tint="#173D52"
+                    android:contentDescription="Edit icon"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Edit Saved Bills"
+                    android:textColor="#173D52"
+                    android:textSize="14sp"
+                    android:paddingStart="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Feature 6 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginTop="4dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_delete"
+                    android:tint="#173D52"
+                    android:contentDescription="Delete icon"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Delete Saved Bills"
+                    android:textColor="#173D52"
+                    android:textSize="14sp"
+                    android:paddingStart="8dp"/>
+
+            </LinearLayout>
+
+            <!-- How to Use -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How to Use VoltBill"
+                android:textColor="#173D52"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select your billing month.&#10;&#10;2. Enter your electricity usage in kWh.&#10;&#10;3. Tap Calculate Bill to estimate your charges.&#10;&#10;4. View your total charges, automatic rebate and final cost.&#10;&#10;5. Tap Save Bill to store your calculation.&#10;&#10;6. Open History to view, edit or delete saved bills."
+                android:textColor="#52666D"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:background="#FFFFFF"
+                android:padding="14dp"/>
+
+            <!-- GitHub Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Project Repository"
+                android:textColor="#173D52"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvGithubLink"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GitHub repository link will be added here."
+                android:textColor="#2878B8"
+                android:textSize="14sp"
+                android:background="#FFFFFF"
+                android:padding="14dp"
+                android:linksClickable="true"/>
+
+            <!-- Copyright -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© 2026 VoltBill. All Rights Reserved."
+                android:textColor="#71858A"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF">
+
+        <Button
+            android:id="@+id/btnHomeNav"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Home"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textColor="#173D52"
+            android:backgroundTint="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnHistoryNav"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="History"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textColor="#173D52"
+            android:backgroundTint="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnAboutNav"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="About"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#173D52"/>
+
+    </LinearLayout>
+
+</LinearLayout>
